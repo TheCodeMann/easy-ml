@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+
+# Trained models
+*.pt
+*.pth
+*.joblib
+
+# Build files
+build/
+dist/
+*.egg-info/
